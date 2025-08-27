@@ -1,0 +1,55 @@
+# -----------------------------
+# Python / Flask
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# -----------------------------
+# Virtual environment
+# -----------------------------
+.venv/
+env/
+venv/
+ENV/
+
+# -----------------------------
+# PyTorch / Transformers
+# -----------------------------
+# Ignorar logs e checkpoints temporários
+logs/
+results/
+*.ckpt
+
+# Checkpoints de treinamento (não necessários para Render)
+trained_model/checkpoint-*/
+trained_model/training_args.bin
+
+# -----------------------------
+# NLTK downloads
+# -----------------------------
+nltk_data/
+
+# -----------------------------
+# Editor / OS
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Arquivos temporários / uploads
+# -----------------------------
+static/uploads/
+*.pdf
+*.txt
+*.csv
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
